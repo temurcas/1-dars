@@ -1,0 +1,17 @@
+table, 
+td,
+tr {
+border: 1px solid black;
+}
+
+.ruki {
+background-color: bisque;
+}
+
+.aziz {
+    background-color: purple;
+}
+
+.k {
+background-color: greenyellow;
+}
